@@ -1,7 +1,7 @@
 {
 	"id": "ai-assistant-chat-bot",
-	"name": "Zekavat AI Assistant",
-	"version": "8.5.1",
+	"name": "AI Assistant Chat Bot",
+	"version": "8.5.0",
 	"minAppVersion": "0.15.0",
 	"description": "Multilingual AI assistant for chat, translation, writing, search, and note management with customizable panels and prompts.",
 	"author": "MH.Zekavat",
