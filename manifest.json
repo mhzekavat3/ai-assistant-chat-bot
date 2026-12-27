@@ -1,0 +1,9 @@
+{
+	"id": "ai-assistant-chat-bot",
+	"name": "AI Assistant & Chat Bot",
+	"version": "8.5.0",
+	"minAppVersion": "0.15.0",
+	"description": "Trilingual AI assistant and chatbot for Obsidian with unified Floating Chat + Search selection toolbar (links exact selected text to search results), native Obsidian-default Settings UI with compact collapsible sections, customizable weekday-italic Shamsi/Gregorian/Hijri date & time format, 45 Theme Presets, 20 numbered layouts, built-in Humanize Text guardrails, and 331+ prompts.",
+	"author": "MH.Zekavat",
+	"isDesktopOnly": false
+}
