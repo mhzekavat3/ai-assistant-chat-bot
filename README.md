@@ -197,3 +197,14 @@ Download the three files from a newer release and replace the corresponding file
 - **چت پاسخ نمی‌دهد** — تنظیمات سرویس، مدل، آدرس و کلید API را بررسی کنید.
 - **اکشن در منوی راست‌کلیک نیست** — گزینه نمایش آن را در تنظیمات افزونه بررسی کنید.
 - **نوار شناور دیده نمی‌شود** — تنظیمات نوار شناور را بررسی و در یک یادداشت قابل ویرایش متن را انتخاب کنید.
+---
+
+## License
+
+Copyright © 2026 MH.Zekavat. All rights reserved.
+
+Personal, non-commercial use is free. Modification, redistribution, sale, and commercial use require prior written permission. See [LICENSE](LICENSE) for the full terms. Third-party components retain their respective licenses.
+
+## مجوز
+
+استفاده شخصی و غیرتجاری رایگان است. ویرایش، انتشار مجدد، فروش و استفاده تجاری به اجازه کتبی قبلی نیاز دارد. متن کامل در فایل [LICENSE](LICENSE) آمده است.
