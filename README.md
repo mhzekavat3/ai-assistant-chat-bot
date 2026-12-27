@@ -84,6 +84,17 @@ AI requests use the provider and model you configure. Availability and usage cos
 - **Appearance** — Choose themes, layouts, and fonts.
 - **Usage** — View daily request, token, and data totals.
 
+### Free API sources and model recommendations
+
+In the connection settings, open **Free Sources** to browse the available providers. Each entry includes guidance on obtaining an API key, information about usage limits, and the models offered by that provider.
+
+1. Choose a provider and click the **+** button. Its connection settings are added to the settings page automatically.
+2. Follow the provider's instructions to obtain your own API key from its website, then enter it in the added settings.
+3. Click **Suggest Models** to view the models available from the provider. Select a model to apply it directly.
+4. Use the recommendations to compare models for your workload, including token consumption and speed.
+5. For an AI-assisted recommendation, configure the AI recommendation option with a suitable API key and describe your intended tasks. The assistant can help identify a model that fits your work.
+
+You can save up to **15 API keys**. Free allowances, model availability, and limits may change depending on the provider.
 ### Updating
 
 Download the three files from a newer release and replace the corresponding files in the plugin folder. Reload Obsidian or disable and re-enable the plugin.
@@ -161,6 +172,21 @@ Download the three files from a newer release and replace the corresponding file
 - **ظاهر** — انتخاب پوسته، چیدمان و فونت.
 - **مصرف** — مشاهده گزارش روزانه درخواست، توکن و داده.
 
+### منابع رایگان API و پیشنهاد مدل
+
+در تنظیمات اتصال، بخش **منابع رایگان** را باز کنید. برای هر سرویس، راهنمای دریافت کلید API، اطلاعات میزان مصرف و محدودیت‌ها و مدل‌های ارائه‌شده نمایش داده می‌شود.
+
+۱. سرویس را انتخاب کنید و روی علامت **+** بزنید. تنظیمات اتصال همان سرویس به صفحه تنظیمات افزونه اضافه می‌شود.
+
+۲. طبق راهنمای سرویس، کلید شخصی خود را از وب‌سایت آن دریافت کنید و در تنظیمات اضافه‌شده وارد کنید.
+
+۳. با زدن **پیشنهاد مدل**، مدل‌های ارائه‌شده توسط همان سرویس را ببینید. با انتخاب هر مدل، همان مدل مستقیماً اعمال می‌شود.
+
+۴. پیشنهادها به انتخاب مدل متناسب با نوع استفاده شما کمک می‌کنند و میزان مصرف توکن و سرعت را در نظر می‌گیرند.
+
+۵. برای دریافت پیشنهاد از خود هوش مصنوعی، گزینه پیشنهاد توسط هوش مصنوعی را با کلید API مناسب تنظیم کنید و نوع کارتان را توضیح دهید تا در انتخاب مدل مناسب به شما کمک کند.
+
+امکان ذخیره حداکثر **۱۵ کلید API** وجود دارد. سهمیه رایگان، مدل‌ها و محدودیت‌ها ممکن است با توجه به سرویس تغییر کنند.
 ### به‌روزرسانی
 
 سه فایل نسخه جدید را در پوشه افزونه جایگزین کنید. سپس Obsidian را دوباره بارگذاری کنید یا افزونه را یک بار غیرفعال و فعال کنید.
